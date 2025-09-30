@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Could not delete</title>
+  <link th:rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css} "/>
+  <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+</head>
+<body>
+<h1>It can not be deleted</h1>
+<h4>The object <strong>MUST</strong> not have any connections with any other object(s).</h4>
+<p th:utext="'The error is - ' + ${error}+ ' -  with number - ' + ${status}"></p>
+<a class="btn btn-dark" href="javascript:history.back()">Go Back</a>
+</body>
+</html>

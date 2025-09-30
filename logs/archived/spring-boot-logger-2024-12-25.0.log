@@ -1,0 +1,828 @@
+2024-12-25 22:59:43,300 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 22:59:43,351 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 19060 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 22:59:43,352 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 22:59:43,353 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 22:59:44,228 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 22:59:44,230 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 22:59:44,259 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 23 ms. Found 0 JDBC repository interfaces.
+2024-12-25 22:59:44,268 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 22:59:44,269 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 22:59:44,282 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
+2024-12-25 22:59:44,779 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 22:59:44,795 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 22:59:44,798 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 22:59:44,799 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 22:59:44,859 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 22:59:44,860 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1452 ms
+2024-12-25 22:59:44,955 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 22:59:45,500 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6d293993
+2024-12-25 22:59:45,502 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 22:59:45,777 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 22:59:45,863 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 22:59:45,907 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 22:59:46,292 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 22:59:46,366 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 22:59:47,389 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 22:59:47,539 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 22:59:47,702 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 22:59:47,726 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 22:59:48,475 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 22:59:48,491 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 22:59:48,497 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 5.752 seconds (process running for 6.429)
+2024-12-25 23:00:00,733 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:00:00,733 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:00:00,735 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 2 ms
+2024-12-25 23:00:00,815 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Opening the home page.
+2024-12-25 23:00:49,249 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-3] Opening the home page.
+2024-12-25 23:19:27,567 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:19:27,570 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:19:27,573 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:19:30,718 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:19:30,759 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 2968 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:19:30,760 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:19:30,762 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:19:31,525 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:19:31,527 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:19:31,555 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 22 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:19:31,566 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:19:31,567 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:19:31,577 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:19:32,024 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:19:32,033 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:19:32,038 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:19:32,038 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:19:32,088 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:19:32,089 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1273 ms
+2024-12-25 23:19:32,181 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:19:32,372 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5b5f9003
+2024-12-25 23:19:32,373 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:19:32,520 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:19:32,571 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:19:32,610 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:19:32,941 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:19:33,001 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:19:34,075 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:19:34,218 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:19:34,369 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:19:34,394 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:19:35,099 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:19:35,115 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:19:35,122 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 4.988 seconds (process running for 5.549)
+2024-12-25 23:19:50,569 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:19:50,569 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:19:50,572 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 2 ms
+2024-12-25 23:19:50,742 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Opening the home page.
+2024-12-25 23:19:53,078 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-2] Opening the home page.
+2024-12-25 23:19:55,064 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-5] Opening the home page.
+2024-12-25 23:19:57,862 ERROR b.k.p.p.c.GlobalDefaultController [http-nio-8081-exec-10] There is a problem with loading the DataBase!
+2024-12-25 23:19:57,867 ERROR o.t.TemplateEngine [http-nio-8081-exec-10] [THYMELEAF][http-nio-8081-exec-10] Exception processing template "No enum constant be.kdg.programming3.projectspring.domain.Genre.Sci-Fi": Error resolving template [No enum constant be.kdg.programming3.projectspring.domain.Genre.Sci-Fi], template might not exist or might not be accessible by any of the configured Template Resolvers
+org.thymeleaf.exceptions.TemplateInputException: Error resolving template [No enum constant be.kdg.programming3.projectspring.domain.Genre.Sci-Fi], template might not exist or might not be accessible by any of the configured Template Resolvers
+	at org.thymeleaf.engine.TemplateManager.resolveTemplate(TemplateManager.java:869)
+	at org.thymeleaf.engine.TemplateManager.parseAndProcess(TemplateManager.java:607)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1103)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1077)
+	at org.thymeleaf.spring6.view.ThymeleafView.renderFragment(ThymeleafView.java:372)
+	at org.thymeleaf.spring6.view.ThymeleafView.render(ThymeleafView.java:192)
+	at org.springframework.web.servlet.DispatcherServlet.render(DispatcherServlet.java:1432)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1168)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2024-12-25 23:19:57,874 ERROR o.a.j.l.DirectJDKLog [http-nio-8081-exec-10] Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.thymeleaf.exceptions.TemplateInputException: Error resolving template [No enum constant be.kdg.programming3.projectspring.domain.Genre.Sci-Fi], template might not exist or might not be accessible by any of the configured Template Resolvers] with root cause
+org.thymeleaf.exceptions.TemplateInputException: Error resolving template [No enum constant be.kdg.programming3.projectspring.domain.Genre.Sci-Fi], template might not exist or might not be accessible by any of the configured Template Resolvers
+	at org.thymeleaf.engine.TemplateManager.resolveTemplate(TemplateManager.java:869)
+	at org.thymeleaf.engine.TemplateManager.parseAndProcess(TemplateManager.java:607)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1103)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1077)
+	at org.thymeleaf.spring6.view.ThymeleafView.renderFragment(ThymeleafView.java:372)
+	at org.thymeleaf.spring6.view.ThymeleafView.render(ThymeleafView.java:192)
+	at org.springframework.web.servlet.DispatcherServlet.render(DispatcherServlet.java:1432)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1168)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2024-12-25 23:26:57,156 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:26:57,160 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:26:57,165 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:27:02,156 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:27:02,208 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 17752 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:27:02,209 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:27:02,210 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:27:02,943 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:27:02,945 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:27:02,976 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 27 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:27:02,986 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:27:02,987 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:27:02,996 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:27:03,474 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:27:03,483 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:27:03,486 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:27:03,486 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:27:03,544 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:27:03,544 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1285 ms
+2024-12-25 23:27:03,635 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:27:03,809 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2f9dda71
+2024-12-25 23:27:03,811 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:27:03,964 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:27:04,018 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:27:04,061 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:27:04,411 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:27:04,471 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:27:05,573 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:27:05,715 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:27:05,871 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:27:05,894 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:27:06,625 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:27:06,640 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:27:06,648 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 5.327 seconds (process running for 6.195)
+2024-12-25 23:27:25,550 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:27:25,551 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:27:25,553 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:27:27,840 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:27:27,887 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 1352 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:27:27,887 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:27:27,888 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:27:28,570 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:27:28,572 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:27:28,595 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 19 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:27:28,604 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:27:28,605 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:27:28,615 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:27:29,052 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:27:29,061 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:27:29,064 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:27:29,064 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:27:29,121 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:27:29,122 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1190 ms
+2024-12-25 23:27:29,198 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:27:29,374 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@707865bd
+2024-12-25 23:27:29,376 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:27:29,503 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:27:29,552 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:27:29,580 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:27:29,885 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:27:29,934 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:27:30,920 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:27:31,052 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:27:31,208 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:27:31,232 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:27:31,948 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:27:31,963 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:27:31,971 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 4.645 seconds (process running for 5.232)
+2024-12-25 23:27:38,890 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-3] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:27:38,890 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-3] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:27:38,891 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-3] Completed initialization in 1 ms
+2024-12-25 23:27:39,296 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The page where all movies are displayed in a table is shown.
+2024-12-25 23:27:56,572 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] Opening the page where new movies can be added.
+2024-12-25 23:27:57,566 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] Opening the page where new customers can be added.
+2024-12-25 23:28:00,486 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] Opening the page where new movies can be added.
+2024-12-25 23:28:01,389 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] Showing the page for all customers.
+2024-12-25 23:28:03,225 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The page where all movies are displayed in a table is shown.
+2024-12-25 23:28:15,288 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] Showing the page for all customers.
+2024-12-25 23:28:17,978 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-2] SQL Error: 0, SQLState: 23503
+2024-12-25 23:28:17,979 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-2] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(6) is still referenced from table "rented_movies".
+2024-12-25 23:28:17,991 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-2] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(6) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:28:18,012 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Showing the page for all customers.
+2024-12-25 23:28:19,309 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-5] SQL Error: 0, SQLState: 23503
+2024-12-25 23:28:19,310 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-5] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(6) is still referenced from table "rented_movies".
+2024-12-25 23:28:19,311 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-5] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(6) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:28:19,329 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-7] Showing the page for all customers.
+2024-12-25 23:28:45,533 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The page where all movies are displayed in a table is shown.
+2024-12-25 23:28:46,942 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] Deleting movie with id [6]
+2024-12-25 23:28:46,967 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] The page where all movies are displayed in a table is shown.
+2024-12-25 23:28:54,213 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] Deleting movie with id [1]
+2024-12-25 23:28:54,233 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The page where all movies are displayed in a table is shown.
+2024-12-25 23:28:55,919 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] Deleting movie with id [3]
+2024-12-25 23:28:55,939 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The page where all movies are displayed in a table is shown.
+2024-12-25 23:28:57,159 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] Deleting movie with id [4]
+2024-12-25 23:28:57,178 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] The page where all movies are displayed in a table is shown.
+2024-12-25 23:28:58,252 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] Deleting movie with id [5]
+2024-12-25 23:28:58,275 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The page where all movies are displayed in a table is shown.
+2024-12-25 23:28:59,869 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] Deleting movie with id [2]
+2024-12-25 23:28:59,891 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The page where all movies are displayed in a table is shown.
+2024-12-25 23:29:02,029 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:29:02,031 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:29:02,035 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:29:05,234 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:29:05,282 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 19872 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:29:05,282 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:29:05,283 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:29:05,942 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:29:05,944 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:29:05,970 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 23 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:29:05,980 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:29:05,981 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:29:05,989 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:29:06,420 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:29:06,427 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:29:06,431 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:29:06,431 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:29:06,484 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:29:06,485 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1161 ms
+2024-12-25 23:29:06,559 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:29:06,727 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@31f77791
+2024-12-25 23:29:06,729 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:29:06,843 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:29:06,898 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:29:06,926 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:29:07,209 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:29:07,272 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:29:08,266 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:29:08,386 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:29:08,539 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:29:08,564 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:29:09,340 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:29:09,359 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:29:09,368 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 4.674 seconds (process running for 5.267)
+2024-12-25 23:31:47,069 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-3] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:31:47,071 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-3] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:31:47,072 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-3] Completed initialization in 1 ms
+2024-12-25 23:31:47,439 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The page where all movies are displayed in a table is shown.
+2024-12-25 23:31:49,304 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] Deleting movie with id [2]
+2024-12-25 23:31:49,364 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The page where all movies are displayed in a table is shown.
+2024-12-25 23:32:05,872 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] Deleting movie with id [4]
+2024-12-25 23:32:05,894 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The page where all movies are displayed in a table is shown.
+2024-12-25 23:32:07,197 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] Deleting movie with id [3]
+2024-12-25 23:32:07,216 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The page where all movies are displayed in a table is shown.
+2024-12-25 23:32:08,146 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] Deleting movie with id [1]
+2024-12-25 23:32:08,161 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The page where all movies are displayed in a table is shown.
+2024-12-25 23:32:08,838 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] Deleting movie with id [5]
+2024-12-25 23:32:08,861 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The page where all movies are displayed in a table is shown.
+2024-12-25 23:32:10,229 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] Deleting movie with id [6]
+2024-12-25 23:32:10,244 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The page where all movies are displayed in a table is shown.
+2024-12-25 23:32:16,845 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] The page where all movies are displayed in a table is shown.
+2024-12-25 23:32:18,360 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] Showing the page for all customers.
+2024-12-25 23:32:19,638 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Deleting customer with id [2]
+2024-12-25 23:32:19,650 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] Showing the page for all customers.
+2024-12-25 23:32:20,458 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Deleting customer with id [3]
+2024-12-25 23:32:20,474 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Showing the page for all customers.
+2024-12-25 23:32:21,187 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] Deleting customer with id [1]
+2024-12-25 23:32:21,198 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-8] Showing the page for all customers.
+2024-12-25 23:32:21,913 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] Deleting customer with id [5]
+2024-12-25 23:32:21,927 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Showing the page for all customers.
+2024-12-25 23:32:22,821 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] Deleting customer with id [6]
+2024-12-25 23:32:22,833 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Showing the page for all customers.
+2024-12-25 23:32:23,640 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-7] Deleting customer with id [4]
+2024-12-25 23:32:23,651 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] Showing the page for all customers.
+2024-12-25 23:32:26,596 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:32:26,600 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:32:26,604 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:33:16,253 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:33:16,301 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 4216 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:33:16,302 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:33:16,303 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:33:16,995 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:33:16,997 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:33:17,021 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 19 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:33:17,029 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:33:17,030 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:33:17,038 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:33:17,458 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:33:17,466 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:33:17,468 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:33:17,469 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:33:17,516 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:33:17,517 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1152 ms
+2024-12-25 23:33:17,597 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:33:17,753 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@707865bd
+2024-12-25 23:33:17,755 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:33:17,882 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:33:17,928 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:33:17,957 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:33:18,256 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:33:18,308 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:33:19,328 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:33:19,476 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:33:19,633 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:33:19,662 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:33:20,385 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:33:20,400 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:33:20,407 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 4.877 seconds (process running for 5.45)
+2024-12-25 23:33:21,803 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:33:21,803 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:33:21,805 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 2 ms
+2024-12-25 23:33:22,197 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Showing the page for all customers.
+2024-12-25 23:33:23,656 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] Deleting customer with id [1]
+2024-12-25 23:33:23,670 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] Showing the page for all customers.
+2024-12-25 23:33:26,977 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The page where all movies are displayed in a table is shown.
+2024-12-25 23:33:28,155 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Showing the page for all customers.
+2024-12-25 23:33:29,271 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] Deleting customer with id [4]
+2024-12-25 23:33:29,289 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] Showing the page for all customers.
+2024-12-25 23:33:31,210 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Deleting customer with id [6]
+2024-12-25 23:33:31,225 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-7] Showing the page for all customers.
+2024-12-25 23:33:32,286 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The page where all movies are displayed in a table is shown.
+2024-12-25 23:35:58,832 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:35:58,834 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:35:58,837 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:36:01,712 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:36:01,754 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 15104 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:36:01,755 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:36:01,755 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:36:02,446 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:36:02,448 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:36:02,471 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 20 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:36:02,479 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:36:02,480 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:36:02,488 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:36:02,919 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:36:02,927 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:36:02,930 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:36:02,930 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:36:02,984 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:36:02,985 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1178 ms
+2024-12-25 23:36:03,058 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:36:03,231 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7f5fcfe9
+2024-12-25 23:36:03,233 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:36:03,358 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:36:03,406 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:36:03,442 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:36:03,745 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:36:03,799 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:36:04,731 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:36:04,849 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:36:04,994 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:36:05,022 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:36:05,710 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:36:05,725 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:36:05,733 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 4.51 seconds (process running for 5.05)
+2024-12-25 23:36:21,818 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:36:21,818 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:36:21,820 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Completed initialization in 2 ms
+2024-12-25 23:36:22,665 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The page where all movies are displayed in a table is shown.
+2024-12-25 23:36:24,093 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Showing the page for all customers.
+2024-12-25 23:36:25,597 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-10] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:25,598 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-10] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".
+2024-12-25 23:36:25,611 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-10] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:25,629 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Showing the page for all customers.
+2024-12-25 23:36:27,264 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-7] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:27,265 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-7] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(3) is still referenced from table "rented_movies".
+2024-12-25 23:36:27,267 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-7] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(3) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:27,284 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Showing the page for all customers.
+2024-12-25 23:36:29,828 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] The page where all movies are displayed in a table is shown.
+2024-12-25 23:36:31,052 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] Deleting movie with id [6]
+2024-12-25 23:36:31,084 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The page where all movies are displayed in a table is shown.
+2024-12-25 23:36:34,057 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] Deleting movie with id [3]
+2024-12-25 23:36:34,078 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The page where all movies are displayed in a table is shown.
+2024-12-25 23:36:35,701 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] Deleting movie with id [2]
+2024-12-25 23:36:35,723 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The page where all movies are displayed in a table is shown.
+2024-12-25 23:36:36,740 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] Deleting movie with id [1]
+2024-12-25 23:36:36,765 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The page where all movies are displayed in a table is shown.
+2024-12-25 23:36:37,804 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] Opening the page where new movies can be added.
+2024-12-25 23:36:39,176 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] Opening the page where new movies can be added.
+2024-12-25 23:36:39,781 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] Showing the page for all customers.
+2024-12-25 23:36:40,894 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] Deleting customer with id [3]
+2024-12-25 23:36:40,908 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] Showing the page for all customers.
+2024-12-25 23:36:42,312 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-4] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:42,312 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-4] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(5) is still referenced from table "rented_movies".
+2024-12-25 23:36:42,313 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-4] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(5) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:42,330 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-7] Showing the page for all customers.
+2024-12-25 23:36:43,910 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-5] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:43,912 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-5] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".
+2024-12-25 23:36:43,913 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-5] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:43,930 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-8] Showing the page for all customers.
+2024-12-25 23:36:44,631 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Deleting customer with id [2]
+2024-12-25 23:36:44,646 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] Showing the page for all customers.
+2024-12-25 23:36:45,556 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Deleting customer with id [1]
+2024-12-25 23:36:45,570 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] Showing the page for all customers.
+2024-12-25 23:36:46,049 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-1] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:46,049 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-1] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".
+2024-12-25 23:36:46,051 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-1] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:46,062 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] Showing the page for all customers.
+2024-12-25 23:36:46,404 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-3] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:46,404 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-3] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".
+2024-12-25 23:36:46,405 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-3] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:46,414 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Showing the page for all customers.
+2024-12-25 23:36:46,771 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-10] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:46,771 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-10] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".
+2024-12-25 23:36:46,772 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-10] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:46,782 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Showing the page for all customers.
+2024-12-25 23:36:47,155 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-7] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:47,157 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-7] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".
+2024-12-25 23:36:47,158 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-7] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(4) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:47,170 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Showing the page for all customers.
+2024-12-25 23:36:47,774 WARN o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-8] SQL Error: 0, SQLState: 23503
+2024-12-25 23:36:47,774 ERROR o.h.e.j.s.SqlExceptionHelper [http-nio-8081-exec-8] ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(5) is still referenced from table "rented_movies".
+2024-12-25 23:36:47,776 ERROR b.k.p.p.c.CustomerController [http-nio-8081-exec-8] There was an error! [could not execute statement [ERROR: update or delete on table "customer" violates foreign key constraint "fk_customer_id" on table "rented_movies"
+  Detail: Key (customer_id)=(5) is still referenced from table "rented_movies".] [delete from customer where customer_id=?]; SQL [delete from customer where customer_id=?]; constraint [fk_customer_id]]
+2024-12-25 23:36:47,789 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] Showing the page for all customers.
+2024-12-25 23:36:48,522 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] Deleting customer with id [6]
+2024-12-25 23:36:48,535 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] Showing the page for all customers.
+2024-12-25 23:36:50,837 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The page where all movies are displayed in a table is shown.
+2024-12-25 23:42:26,970 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] Opening the page where new movies can be added.
+2024-12-25 23:42:40,852 ERROR o.a.j.l.DirectJDKLog [http-nio-8081-exec-10] Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'be.kdg.programming3.projectspring.domain.Genre'. Check configuration for 'genre'] with root cause
+jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'be.kdg.programming3.projectspring.domain.Genre'. Check configuration for 'genre'
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getExceptionForNullValidator(ConstraintTree.java:116)
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getInitializedConstraintValidator(ConstraintTree.java:162)
+	at org.hibernate.validator.internal.engine.constraintvalidation.SimpleConstraintTree.validateConstraints(SimpleConstraintTree.java:58)
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.validateConstraints(ConstraintTree.java:75)
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.doValidateConstraint(MetaConstraint.java:130)
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.validateConstraint(MetaConstraint.java:123)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateMetaConstraint(ValidatorImpl.java:555)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForSingleDefaultGroupElement(ValidatorImpl.java:518)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForDefaultGroup(ValidatorImpl.java:488)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForCurrentGroup(ValidatorImpl.java:450)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateInContext(ValidatorImpl.java:400)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validate(ValidatorImpl.java:172)
+	at org.springframework.validation.beanvalidation.SpringValidatorAdapter.validate(SpringValidatorAdapter.java:106)
+	at org.springframework.boot.autoconfigure.validation.ValidatorAdapter.validate(ValidatorAdapter.java:67)
+	at org.springframework.validation.DataBinder.validate(DataBinder.java:1264)
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.validateIfApplicable(ModelAttributeMethodProcessor.java:233)
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:155)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:178)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2024-12-25 23:46:50,045 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:46:50,047 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:46:50,048 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:46:53,525 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:46:53,597 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 16564 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:46:53,598 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:46:53,600 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:46:54,635 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:46:54,636 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:46:54,663 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 22 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:46:54,672 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:46:54,673 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:46:54,681 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:46:55,147 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:46:55,157 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:46:55,160 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:46:55,160 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:46:55,210 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:46:55,211 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1547 ms
+2024-12-25 23:46:55,312 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:46:55,505 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@48cb2d73
+2024-12-25 23:46:55,507 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:46:55,634 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:46:55,685 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:46:55,715 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:46:56,049 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:46:56,105 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:46:57,147 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:46:57,295 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:46:57,441 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:46:57,466 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:46:58,139 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:46:58,153 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:46:58,160 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 5.298 seconds (process running for 5.94)
+2024-12-25 23:48:08,379 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:48:08,382 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:48:08,386 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:48:10,582 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:48:10,619 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 7872 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:48:10,620 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:48:10,621 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:48:11,331 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:48:11,333 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:48:11,358 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 21 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:48:11,366 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:48:11,367 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:48:11,377 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:48:11,812 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:48:11,821 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:48:11,824 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:48:11,824 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:48:11,883 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:48:11,883 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1222 ms
+2024-12-25 23:48:11,966 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:48:12,163 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@707865bd
+2024-12-25 23:48:12,165 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:48:12,341 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:48:12,395 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:48:12,441 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:48:12,762 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:48:12,821 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:48:13,886 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:48:14,022 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:48:14,145 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:48:14,166 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:48:14,863 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:48:14,878 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:48:14,885 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 4.756 seconds (process running for 5.304)
+2024-12-25 23:48:16,264 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:48:16,264 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:48:16,265 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 0 ms
+2024-12-25 23:48:16,351 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] Opening the page where new movies can be added.
+2024-12-25 23:48:30,899 ERROR o.a.j.l.DirectJDKLog [http-nio-8081-exec-2] Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'be.kdg.programming3.projectspring.domain.Genre'. Check configuration for 'genre'] with root cause
+jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'be.kdg.programming3.projectspring.domain.Genre'. Check configuration for 'genre'
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getExceptionForNullValidator(ConstraintTree.java:116)
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getInitializedConstraintValidator(ConstraintTree.java:162)
+	at org.hibernate.validator.internal.engine.constraintvalidation.SimpleConstraintTree.validateConstraints(SimpleConstraintTree.java:58)
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.validateConstraints(ConstraintTree.java:75)
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.doValidateConstraint(MetaConstraint.java:130)
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.validateConstraint(MetaConstraint.java:123)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateMetaConstraint(ValidatorImpl.java:555)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForSingleDefaultGroupElement(ValidatorImpl.java:518)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForDefaultGroup(ValidatorImpl.java:488)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForCurrentGroup(ValidatorImpl.java:450)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateInContext(ValidatorImpl.java:400)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validate(ValidatorImpl.java:172)
+	at org.springframework.validation.beanvalidation.SpringValidatorAdapter.validate(SpringValidatorAdapter.java:106)
+	at org.springframework.boot.autoconfigure.validation.ValidatorAdapter.validate(ValidatorAdapter.java:67)
+	at org.springframework.validation.DataBinder.validate(DataBinder.java:1264)
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.validateIfApplicable(ModelAttributeMethodProcessor.java:233)
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:155)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:178)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2024-12-25 23:48:51,141 INFO o.s.o.j.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:48:51,144 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2024-12-25 23:48:51,150 INFO c.z.h.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2024-12-25 23:48:54,241 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-12-25 23:48:54,283 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 6452 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-12-25 23:48:54,284 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-12-25 23:48:54,285 INFO o.s.b.SpringApplication [main] The following 2 profiles are active: "prod", "JPATemplate"
+2024-12-25 23:48:54,939 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:48:54,940 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-12-25 23:48:54,966 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 21 ms. Found 0 JDBC repository interfaces.
+2024-12-25 23:48:54,973 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-25 23:48:54,974 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-25 23:48:54,983 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2024-12-25 23:48:55,429 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-12-25 23:48:55,438 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:48:55,441 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-12-25 23:48:55,442 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-12-25 23:48:55,503 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-12-25 23:48:55,503 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1173 ms
+2024-12-25 23:48:55,581 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Starting...
+2024-12-25 23:48:55,768 INFO c.z.h.p.HikariPool [main] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3086f480
+2024-12-25 23:48:55,769 INFO c.z.h.HikariDataSource [main] HikariPool-1 - Start completed.
+2024-12-25 23:48:55,915 INFO o.h.j.i.u.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-12-25 23:48:55,964 INFO o.h.Version [main] HHH000412: Hibernate ORM core version 6.5.3.Final
+2024-12-25 23:48:56,003 INFO o.h.c.i.RegionFactoryInitiator [main] HHH000026: Second-level cache disabled
+2024-12-25 23:48:56,311 INFO o.s.o.j.p.SpringPersistenceUnitInfo [main] No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-12-25 23:48:56,368 WARN o.h.e.j.d.i.DialectFactoryImpl [main] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-12-25 23:48:57,379 INFO o.h.e.t.j.p.i.JtaPlatformInitiator [main] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-12-25 23:48:57,518 INFO o.s.o.j.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-25 23:48:57,697 WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-12-25 23:48:57,720 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-12-25 23:48:58,435 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-12-25 23:48:58,452 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-12-25 23:48:58,459 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 4.89 seconds (process running for 5.715)
+2024-12-25 23:49:08,203 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-25 23:49:08,204 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-12-25 23:49:08,205 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-12-25 23:49:08,319 ERROR o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'java.lang.Double'. Check configuration for 'price'] with root cause
+jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'java.lang.Double'. Check configuration for 'price'
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getExceptionForNullValidator(ConstraintTree.java:116)
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getInitializedConstraintValidator(ConstraintTree.java:162)
+	at org.hibernate.validator.internal.engine.constraintvalidation.SimpleConstraintTree.validateConstraints(SimpleConstraintTree.java:58)
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.validateConstraints(ConstraintTree.java:75)
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.doValidateConstraint(MetaConstraint.java:130)
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.validateConstraint(MetaConstraint.java:123)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateMetaConstraint(ValidatorImpl.java:555)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForSingleDefaultGroupElement(ValidatorImpl.java:518)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForDefaultGroup(ValidatorImpl.java:488)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForCurrentGroup(ValidatorImpl.java:450)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateInContext(ValidatorImpl.java:400)
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validate(ValidatorImpl.java:172)
+	at org.springframework.validation.beanvalidation.SpringValidatorAdapter.validate(SpringValidatorAdapter.java:106)
+	at org.springframework.boot.autoconfigure.validation.ValidatorAdapter.validate(ValidatorAdapter.java:67)
+	at org.springframework.validation.DataBinder.validate(DataBinder.java:1264)
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.validateIfApplicable(ModelAttributeMethodProcessor.java:233)
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:155)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:178)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

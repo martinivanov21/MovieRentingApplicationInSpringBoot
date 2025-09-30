@@ -1,0 +1,28 @@
+2024-10-25 10:22:11,943 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 18668 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-10-25 10:22:11,947 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-10-25 10:22:11,948 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-10-25 10:22:13,017 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-10-25 10:22:13,028 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-10-25 10:22:13,031 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-10-25 10:22:13,032 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-10-25 10:22:13,104 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-10-25 10:22:13,106 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1102 ms
+2024-10-25 10:22:13,234 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-10-25 10:22:13,737 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-10-25 10:22:13,756 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-10-25 10:22:13,763 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.45 seconds (process running for 3.254)
+2024-10-25 10:22:42,334 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-10-25 10:22:42,335 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-10-25 10:22:42,336 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-10-25 10:22:42,396 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Home page is loaded
+2024-10-25 10:22:44,472 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-7] Home page is loaded
+2024-10-25 10:22:44,655 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-9] Home page is loaded
+2024-10-25 10:22:49,025 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The movies are being shown
+2024-10-25 10:23:02,210 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] The movies are being shown
+2024-10-25 10:23:12,515 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] All the customers are present
+2024-10-25 10:23:39,365 INFO b.k.p.p.r.MovieRepositoryImpl [http-nio-8081-exec-6] Created movie: d3ede with ID: 7
+2024-10-25 10:23:39,370 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] New movie added: d3ede, genre Action,date 0112-11-11,price 12.0
+2024-10-25 10:23:39,379 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The movies are being shown
+2024-10-25 10:24:12,141 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Adding new customer
+2024-10-25 10:24:27,815 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] New customer created: ecec ecec
+2024-10-25 10:24:27,822 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] All the customers are present

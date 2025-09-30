@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${movie.title}"></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link th:href="@{/css/mystyle.css}" rel="stylesheet" />
+</head>
+<body>
+<nav th:insert="~{fragments/topNav::copyNav}">Nav</nav>
+
+<h1 class="text-center">Renter Details</h1>
+<h4 class="text-center">Movie: <span th:text="${movie.title}">Test</span></h4>
+
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+    <table class="table table-hover">
+        <thead class="table-primary">
+        <tr>
+            <th scope="col">Id</th>
+            <th scope="col">First name</th>
+            <th scope="col">Last name</th>
+            <th scope="col"></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="c : ${customer}">
+            <td th:text="${c.customerId}"></td>
+            <td th:text="${c.firstName}"></td>
+            <td th:text="${c.lastName}"></td>
+            <td>
+                <form th:action="@{/removeCustomerFromMovie/{movieId}/{customerId}(movieId=${movie.movieId},customerId=${c.customerId})}" method="post">
+                    <button type="submit" class="btn btn-danger">Remove</button>
+                </form>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-md-3 ">
+    <h2>Add Renter(s)</h2>
+    <form th:action="@{/rentedBy/addRenter}" method="post" class="text-center">
+        <input type="hidden" th:value="${movie.movieId}" name="movieId"/>
+        <div class="form-form">
+            <label for="customerId">Select Customer</label>
+            <select id="customerId" name="customerId" class="form-control" required>
+                <option th:each="cust : ${allCustomers}" th:value="${cust.customerId}" th:text="${cust.firstName+ ' ' +cust.lastName}"></option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary mt-3">Add Renter</button>
+    </form>
+    </div>
+</div>
+
+<footer th:replace="~{fragments/footerBot::footerCopy}"></footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+2024-11-19 14:23:14,698 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-11-19 14:23:14,739 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 2916 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-19 14:23:14,739 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-19 14:23:14,740 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-19 14:23:16,193 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-19 14:23:16,203 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-19 14:23:16,207 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-19 14:23:16,207 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-19 14:23:16,256 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-19 14:23:16,256 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1473 ms
+2024-11-19 14:23:16,398 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-19 14:23:17,050 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-19 14:23:17,065 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-19 14:23:17,072 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.86 seconds (process running for 3.48)
+2024-11-19 14:23:50,964 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-19 14:23:50,965 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Initializing Servlet 'dispatcherServlet'
+2024-11-19 14:23:50,966 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Completed initialization in 0 ms
+2024-11-19 14:23:51,014 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-2] Home page is loaded
+2024-11-19 14:23:53,595 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-19 14:23:57,577 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-19 14:24:00,388 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-19 14:24:26,224 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] All the customers are present
+2024-11-19 14:24:58,257 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] Processing Lady Bird
+2024-11-19 14:24:58,258 INFO b.k.p.p.r.MovieRepositoryImpl [http-nio-8081-exec-9] Created movie: Lady Bird with ID: 7
+2024-11-19 14:24:58,268 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-19 14:25:07,870 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] Adding new customer
+2024-11-19 14:25:08,894 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-4] Home page is loaded
+2024-11-19 14:25:09,641 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] The movies are being shown
+2024-11-19 14:25:12,278 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] Adding new customer
+2024-11-19 14:25:16,772 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] All the customers are present
+2024-11-19 14:40:34,317 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2024-11-19 14:40:34,350 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 6816 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-19 14:40:34,351 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-19 14:40:34,352 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-19 14:40:35,265 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-19 14:40:35,274 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-19 14:40:35,277 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-19 14:40:35,278 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-19 14:40:35,323 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-19 14:40:35,323 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 930 ms
+2024-11-19 14:40:35,456 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-19 14:40:35,944 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-19 14:40:35,963 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-19 14:40:35,971 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.357 seconds (process running for 2.95)
+2024-11-19 14:40:44,303 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-19 14:40:44,303 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-19 14:40:44,304 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-11-19 14:40:44,350 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Home page is loaded
+2024-11-19 14:40:46,075 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] All the customers are present
+2024-11-19 14:41:05,445 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] Processing Lady Bird
+2024-11-19 14:41:05,446 INFO b.k.p.p.r.MovieRepositoryImpl [http-nio-8081-exec-5] Created movie: Lady Bird with ID: 7
+2024-11-19 14:41:05,458 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The movies are being shown

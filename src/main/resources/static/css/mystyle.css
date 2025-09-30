@@ -1,0 +1,79 @@
+body{
+    background-color: #FFE6A5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /*color: #605678;*/
+}
+main {
+    flex: 1;
+}
+h1, h2, h3, h4, h5, h6 {
+    /*color: #605678;*/
+    text-align: center;
+}
+
+.form-control,
+.form-select {
+    border: 2px solid #8ABFA3;
+    border-radius: 4px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #605678;
+    box-shadow: none;
+}
+
+label {
+    font-weight: bold;
+    color: #605678;
+}
+
+.form-form {
+    background-color: #FFBF61;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+
+/*FOOTER PART*/
+
+.custom-footer {
+    color: #8ABFA3;
+    background-color: #605678;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    margin-top: 36%; !important;
+}
+
+
+.custom-footer a {
+    color: #8ABFA3;
+    font-weight: bold;
+}
+.custom-footer p {
+    color: #8ABFA3;
+    font-weight: bold;
+}
+
+.custom-footer a:hover {
+    color: #FFBF61;
+    font-weight: bold;
+}
+
+/* making so the covers of movies have the same size */
+.fixed-size-cover {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+

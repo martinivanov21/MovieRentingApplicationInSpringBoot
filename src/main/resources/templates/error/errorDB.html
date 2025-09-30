@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Base error</title>
+    <link th:rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css} "/>
+    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+</head>
+<body>
+<h1>There is a problem with the data base. Our IT team is working on it.</h1>
+    <p th:text="'Error:' +${error}"></p>
+    <p th:text="'Status: '+${status}"></p>
+    <p th:text="'Message: '+${message}"></p>
+<a class="btn btn-dark" href="javascript:history.back()">Go Back</a>
+
+</body>
+</html>

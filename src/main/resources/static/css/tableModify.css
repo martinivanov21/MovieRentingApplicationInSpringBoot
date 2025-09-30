@@ -1,0 +1,16 @@
+
+.table > tbody> tr {
+    --bs-table-color-type: #FFBF61; !important;
+    --bs-table-bg-type: #605678; !important;
+    font-weight: bold;
+}
+.table > thead >tr {
+    /*font-size: 2    em;*/
+}
+.link-purple {
+    color: #FFBF61;
+    text-decoration: none;
+}
+.link-purple:hover{
+    color: black;
+}

@@ -1,0 +1,344 @@
+2024-11-11 17:43:29,414 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 11700 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 17:43:29,418 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 17:43:29,419 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 17:43:30,412 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 17:43:30,427 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:43:30,429 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 17:43:30,431 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 17:43:30,480 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 17:43:30,481 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1018 ms
+2024-11-11 17:43:30,594 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 17:43:31,076 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:43:31,093 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 17:43:31,100 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.304 seconds (process running for 3.038)
+2024-11-11 17:43:36,051 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 17:43:36,051 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 17:43:36,051 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 0 ms
+2024-11-11 17:43:36,103 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Home page is loaded
+2024-11-11 17:43:38,835 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-11 17:45:03,019 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 20656 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 17:45:03,022 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 17:45:03,023 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 17:45:04,009 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 17:45:04,018 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:45:04,024 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 17:45:04,026 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 17:45:04,081 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 17:45:04,081 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 982 ms
+2024-11-11 17:45:04,206 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 17:45:04,662 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:45:04,678 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 17:45:04,686 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.173 seconds (process running for 2.741)
+2024-11-11 17:45:11,302 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 17:45:11,302 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 17:45:11,304 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-11-11 17:45:11,332 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The movies are being shown
+2024-11-11 17:45:12,306 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] The movies are being shown
+2024-11-11 17:45:13,951 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-7] Home page is loaded
+2024-11-11 17:45:15,444 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-6] Home page is loaded
+2024-11-11 17:45:16,236 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] The movies are being shown
+2024-11-11 17:45:22,100 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] All the customers are present
+2024-11-11 17:45:23,659 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] The movies are being shown
+2024-11-11 17:45:24,485 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] Adding new customer
+2024-11-11 17:45:25,745 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-11 17:45:37,248 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] All the customers are present
+2024-11-11 17:45:38,393 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-11 17:45:43,658 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Adding new customer
+2024-11-11 17:50:19,920 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 16392 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 17:50:19,922 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 17:50:19,924 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 17:50:20,740 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 17:50:20,748 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:50:20,752 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 17:50:20,753 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 17:50:20,793 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 17:50:20,793 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 823 ms
+2024-11-11 17:50:20,895 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 17:50:21,330 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:50:21,346 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 17:50:21,353 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.929 seconds (process running for 2.461)
+2024-11-11 17:50:27,003 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 17:50:27,004 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 17:50:27,005 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-11-11 17:50:27,039 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The movies are being shown
+2024-11-11 17:50:28,600 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The movies are being shown
+2024-11-11 17:52:23,464 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 20216 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 17:52:23,466 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 17:52:23,467 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 17:52:24,327 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 17:52:24,337 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:52:24,341 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 17:52:24,341 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 17:52:24,387 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 17:52:24,388 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 877 ms
+2024-11-11 17:52:24,496 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 17:52:24,983 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 17:52:25,000 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 17:52:25,006 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.033 seconds (process running for 2.577)
+2024-11-11 18:02:41,247 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 22224 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:02:41,250 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:02:41,250 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:02:42,132 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:02:42,141 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:02:42,146 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:02:42,146 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:02:42,200 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:02:42,201 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 907 ms
+2024-11-11 18:02:42,329 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:02:42,804 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:02:42,819 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:02:42,827 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.153 seconds (process running for 2.748)
+2024-11-11 18:02:47,111 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-3] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:02:47,112 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-3] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:02:47,113 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-3] Completed initialization in 1 ms
+2024-11-11 18:02:47,149 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-11 18:02:47,426 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The movies are being shown
+2024-11-11 18:02:49,325 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Adding new customer
+2024-11-11 18:02:51,669 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Adding new customer
+2024-11-11 18:02:52,241 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] Adding new customer
+2024-11-11 18:02:52,675 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Adding new customer
+2024-11-11 18:02:55,373 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] All the customers are present
+2024-11-11 18:02:57,406 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The movies are being shown
+2024-11-11 18:02:59,321 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-8] Home page is loaded
+2024-11-11 18:03:00,315 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Adding new customer
+2024-11-11 18:03:01,400 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-10] Home page is loaded
+2024-11-11 18:03:02,240 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Adding new customer
+2024-11-11 18:03:03,146 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The movies are being shown
+2024-11-11 18:03:04,706 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Adding new customer
+2024-11-11 18:03:05,570 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] All the customers are present
+2024-11-11 18:04:29,431 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] All the customers are present
+2024-11-11 18:04:30,807 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] All the customers are present
+2024-11-11 18:04:53,048 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] All the customers are present
+2024-11-11 18:04:53,791 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] The movies are being shown
+2024-11-11 18:04:58,896 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] All the customers are present
+2024-11-11 18:05:39,071 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-4] Home page is loaded
+2024-11-11 18:05:40,095 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] The movies are being shown
+2024-11-11 18:05:41,910 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] All the customers are present
+2024-11-11 18:05:43,503 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The movies are being shown
+2024-11-11 18:06:52,546 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] All the customers are present
+2024-11-11 18:06:53,037 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] All the customers are present
+2024-11-11 18:06:53,392 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] All the customers are present
+2024-11-11 18:06:53,766 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-6] All the customers are present
+2024-11-11 18:06:54,471 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-11 18:06:55,072 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The movies are being shown
+2024-11-11 18:06:56,128 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-6] The movies are being shown
+2024-11-11 18:06:57,193 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] The movies are being shown
+2024-11-11 18:06:58,044 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] All the customers are present
+2024-11-11 18:06:58,709 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] All the customers are present
+2024-11-11 18:08:28,856 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 9556 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:08:28,857 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:08:28,859 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:08:29,709 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:08:29,718 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:08:29,722 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:08:29,722 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:08:29,773 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:08:29,775 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 876 ms
+2024-11-11 18:08:29,880 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:08:30,266 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:08:30,283 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:08:30,290 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.024 seconds (process running for 2.592)
+2024-11-11 18:08:30,452 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:08:30,452 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:08:30,453 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-11-11 18:08:30,500 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Home page is loaded
+2024-11-11 18:08:32,692 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-11 18:08:35,258 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The movies are being shown
+2024-11-11 18:08:36,418 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] The movies are being shown
+2024-11-11 18:08:37,304 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] All the customers are present
+2024-11-11 18:08:38,403 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] The movies are being shown
+2024-11-11 18:08:39,379 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The movies are being shown
+2024-11-11 18:08:40,102 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] The movies are being shown
+2024-11-11 18:08:40,975 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] All the customers are present
+2024-11-11 18:08:41,628 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] All the customers are present
+2024-11-11 18:08:43,444 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-10] The movies are being shown
+2024-11-11 18:08:44,490 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-4] Home page is loaded
+2024-11-11 18:08:45,249 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] The movies are being shown
+2024-11-11 18:08:46,000 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] All the customers are present
+2024-11-11 18:08:46,857 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The movies are being shown
+2024-11-11 18:08:48,587 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-11 18:08:49,509 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Adding new customer
+2024-11-11 18:08:50,638 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-4] All the customers are present
+2024-11-11 18:08:52,248 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-8] All the customers are present
+2024-11-11 18:08:52,928 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-11 18:08:53,583 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] All the customers are present
+2024-11-11 18:08:55,435 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] All the customers are present
+2024-11-11 18:09:00,582 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] All the customers are present
+2024-11-11 18:09:02,107 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-7] The movies are being shown
+2024-11-11 18:09:03,573 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The movies are being shown
+2024-11-11 18:09:11,922 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Adding new customer
+2024-11-11 18:10:00,777 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-8] The movies are being shown
+2024-11-11 18:10:01,621 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-4] Home page is loaded
+2024-11-11 18:10:02,656 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-7] All the customers are present
+2024-11-11 18:10:04,755 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-10] Adding new customer
+2024-11-11 18:11:10,920 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 21620 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:11:10,922 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:11:10,923 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:11:11,765 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:11:11,773 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:11:11,777 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:11:11,778 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:11:11,821 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:11:11,821 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 854 ms
+2024-11-11 18:11:11,918 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:11:12,305 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:11:12,322 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:11:12,328 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.895 seconds (process running for 2.441)
+2024-11-11 18:11:15,923 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:11:15,924 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:11:15,926 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 2 ms
+2024-11-11 18:11:17,307 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-11 18:11:20,772 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] The movies are being shown
+2024-11-11 18:12:05,708 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 19808 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:12:05,710 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:12:05,710 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:12:06,546 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:12:06,555 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:12:06,559 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:12:06,560 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:12:06,604 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:12:06,605 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 849 ms
+2024-11-11 18:12:06,720 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:12:07,138 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:12:07,155 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:12:07,162 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.983 seconds (process running for 2.581)
+2024-11-11 18:12:10,359 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:12:10,359 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:12:10,361 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-11-11 18:12:10,403 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-1] The movies are being shown
+2024-11-11 18:12:11,208 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The movies are being shown
+2024-11-11 18:12:11,463 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-5] The movies are being shown
+2024-11-11 18:12:12,065 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-4] The movies are being shown
+2024-11-11 18:12:13,786 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-11 18:12:14,701 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-9] The movies are being shown
+2024-11-11 18:12:15,851 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-8] All the customers are present
+2024-11-11 18:12:17,563 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Adding new customer
+2024-11-11 18:12:19,717 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-4] Home page is loaded
+2024-11-11 18:12:24,445 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-3] The movies are being shown
+2024-11-11 18:13:02,656 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 15876 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:13:02,657 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:13:02,658 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:13:03,378 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:13:03,386 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:13:03,389 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:13:03,390 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:13:03,438 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:13:03,438 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 743 ms
+2024-11-11 18:13:03,531 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:13:03,915 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:13:03,930 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:13:03,936 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.779 seconds (process running for 2.244)
+2024-11-11 18:13:07,314 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:13:07,314 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:13:07,315 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Completed initialization in 1 ms
+2024-11-11 18:13:12,908 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-8] Home page is loaded
+2024-11-11 18:13:14,246 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-10] Home page is loaded
+2024-11-11 18:13:15,690 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-9] Home page is loaded
+2024-11-11 18:13:16,382 INFO b.k.p.p.c.MovieController [http-nio-8081-exec-2] The movies are being shown
+2024-11-11 18:13:17,116 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-8] All the customers are present
+2024-11-11 18:13:18,939 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Adding new customer
+2024-11-11 18:13:50,575 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 22560 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:13:50,577 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:13:50,578 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:13:51,677 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:13:51,699 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:13:51,708 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:13:51,709 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:13:51,785 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:13:51,786 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 1150 ms
+2024-11-11 18:13:52,040 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:13:52,599 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:13:52,623 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:13:52,632 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.737 seconds (process running for 3.51)
+2024-11-11 18:13:53,324 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:13:53,325 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:13:53,327 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Completed initialization in 2 ms
+2024-11-11 18:13:53,374 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-2] Adding new customer
+2024-11-11 18:13:53,759 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-5] Adding new customer
+2024-11-11 18:13:53,982 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-3] Adding new customer
+2024-11-11 18:13:54,195 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-9] Adding new customer
+2024-11-11 18:14:30,104 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 22116 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:14:30,106 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:14:30,107 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:14:30,897 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:14:30,907 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:14:30,910 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:14:30,910 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:14:30,954 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:14:30,955 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 806 ms
+2024-11-11 18:14:31,046 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:14:31,432 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:14:31,447 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:14:31,454 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.86 seconds (process running for 2.345)
+2024-11-11 18:14:34,679 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:14:34,679 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:14:34,681 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2024-11-11 18:14:34,722 INFO b.k.p.p.c.CustomerController [http-nio-8081-exec-1] Adding new customer
+2024-11-11 18:14:36,290 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-3] Home page is loaded
+2024-11-11 18:14:37,148 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-2] Home page is loaded
+2024-11-11 18:15:05,327 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 2964 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:15:05,330 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:15:05,330 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:15:06,135 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:15:06,144 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:06,147 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:15:06,148 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:15:06,193 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:15:06,193 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 820 ms
+2024-11-11 18:15:06,297 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:15:06,711 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:06,726 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:15:06,733 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.933 seconds (process running for 2.564)
+2024-11-11 18:15:09,995 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:15:09,995 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:15:09,996 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-2] Completed initialization in 1 ms
+2024-11-11 18:15:10,040 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-2] Home page is loaded
+2024-11-11 18:15:10,202 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Home page is loaded
+2024-11-11 18:15:11,040 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-3] Home page is loaded
+2024-11-11 18:15:11,538 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-4] Home page is loaded
+2024-11-11 18:15:11,941 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-6] Home page is loaded
+2024-11-11 18:15:34,778 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 22664 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:15:34,780 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:15:34,781 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:15:35,546 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:15:35,560 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:35,564 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:15:35,564 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:15:35,618 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:15:35,619 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 791 ms
+2024-11-11 18:15:35,714 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:15:36,103 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:36,119 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:15:36,126 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.835 seconds (process running for 2.33)
+2024-11-11 18:15:41,114 INFO o.a.j.l.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-11 18:15:41,114 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2024-11-11 18:15:41,116 INFO o.s.w.s.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 2 ms
+2024-11-11 18:15:41,155 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-1] Home page is loaded
+2024-11-11 18:15:42,134 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-2] Home page is loaded
+2024-11-11 18:15:42,503 INFO b.k.p.p.c.HomeController [http-nio-8081-exec-3] Home page is loaded
+2024-11-11 18:15:49,783 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 21888 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:15:49,785 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:15:49,786 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:15:50,625 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:15:50,633 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:50,637 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:15:50,637 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:15:50,697 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:15:50,697 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 870 ms
+2024-11-11 18:15:50,830 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:15:51,293 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:51,309 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:15:51,316 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 2.065 seconds (process running for 2.587)
+2024-11-11 18:15:55,716 INFO o.s.b.StartupInfoLogger [main] Starting ProjectSpringApplication using Java 21.0.4 with PID 19816 (C:\KdG\Programming 3\ProjectSpring\build\classes\java\main started by marti in C:\KdG\Programming 3\ProjectSpring)
+2024-11-11 18:15:55,718 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.3.4, Spring v6.1.13
+2024-11-11 18:15:55,719 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2024-11-11 18:15:56,534 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8081 (http)
+2024-11-11 18:15:56,545 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:56,549 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2024-11-11 18:15:56,549 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.30]
+2024-11-11 18:15:56,596 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2024-11-11 18:15:56,598 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 828 ms
+2024-11-11 18:15:56,715 INFO o.s.b.a.w.s.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2024-11-11 18:15:57,126 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2024-11-11 18:15:57,148 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8081 (http) with context path '/'
+2024-11-11 18:15:57,155 INFO o.s.b.StartupInfoLogger [main] Started ProjectSpringApplication in 1.988 seconds (process running for 2.528)

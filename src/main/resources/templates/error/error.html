@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Error</title>
+  <link th:rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css} "/>
+  <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>There is a problem.</h1>
+      <p th:text="'Error:' +${error}"></p>
+      <p th:text="'Status: '+${}"></p>
+      <p th:text="'Message: '+${message}"></p>
+
+  </div>
+
+</body>
+</html>

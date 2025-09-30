@@ -1,0 +1,12 @@
+.btn-primary{
+    background-color: #605678; !important;
+    color: #8ABFA3 ; !important;
+    border: #8ABFA3; !important;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: whitesmoke; !important;
+    color: black ; !important;
+    border: black; !important;
+    font-weight: bold;
+}
